@@ -1,0 +1,112 @@
+{
+  "metadata": {
+    "generated": "2025-12-17 10:48:21",
+    "project_path": "./examples/python-project",
+    "language": "python",
+    "total_files": 2,
+    "total_smells": 7
+  },
+  "statistics": {
+    "by_type": {
+      "Assertion Roulette": 4,
+      "Long Test": 1,
+      "Ignored Test": 2
+    },
+    "by_severity": {
+      "medium": 4,
+      "low": 1,
+      "high": 2
+    },
+    "by_file": {
+      "examples/python-project/tests/test_calculator.py": 6,
+      "examples/python-project/tests/test_user_service.py": 1
+    }
+  },
+  "smells": [
+    {
+      "type": "Assertion Roulette",
+      "file_path": "examples/python-project/tests/test_calculator.py",
+      "line_number": 147,
+      "severity": "medium",
+      "description": "Método de teste 'test_multiple_assertions_no_messages' tem 5 asserções sem mensagens descritivas.",
+      "suggestion": "Adicione mensagens descritivas às asserções para facilitar a identificação de falhas. Exemplo: assert x == y, 'X deveria ser igual a Y'",
+      "method_name": "test_multiple_assertions_no_messages",
+      "details": {
+        "assertion_count": 5
+      }
+    },
+    {
+      "type": "Assertion Roulette",
+      "file_path": "examples/python-project/tests/test_calculator.py",
+      "line_number": 38,
+      "severity": "medium",
+      "description": "Método de teste 'test_addition_with_assertion_roulette' tem 5 asserções sem mensagens descritivas.",
+      "suggestion": "Adicione mensagens descritivas às asserções para facilitar a identificação de falhas. Exemplo: assert x == y, 'X deveria ser igual a Y'",
+      "method_name": "test_addition_with_assertion_roulette",
+      "details": {
+        "assertion_count": 5
+      }
+    },
+    {
+      "type": "Assertion Roulette",
+      "file_path": "examples/python-project/tests/test_calculator.py",
+      "line_number": 66,
+      "severity": "medium",
+      "description": "Método de teste 'test_division_very_long_test' tem 13 asserções sem mensagens descritivas.",
+      "suggestion": "Adicione mensagens descritivas às asserções para facilitar a identificação de falhas. Exemplo: assert x == y, 'X deveria ser igual a Y'",
+      "method_name": "test_division_very_long_test",
+      "details": {
+        "assertion_count": 13
+      }
+    },
+    {
+      "type": "Long Test",
+      "file_path": "examples/python-project/tests/test_calculator.py",
+      "line_number": 66,
+      "severity": "low",
+      "description": "Método de teste 'test_division_very_long_test' é muito longo com 63 linhas.",
+      "suggestion": "Considere dividir este teste em múltiplos testes menores, cada um focando em um aspecto específico. Extraia setup comum para métodos fixtures.",
+      "method_name": "test_division_very_long_test",
+      "details": {
+        "line_count": 63,
+        "threshold": 50
+      }
+    },
+    {
+      "type": "Ignored Test",
+      "file_path": "examples/python-project/tests/test_calculator.py",
+      "line_number": 140,
+      "severity": "high",
+      "description": "Método de teste 'test_advanced_operations' está marcado para ser ignorado/pulado. Razão: Não implementado ainda",
+      "suggestion": "Investigue por que este teste está sendo ignorado. Corrija o teste ou remova-o se não for mais necessário.",
+      "method_name": "test_advanced_operations",
+      "details": {
+        "skip_reason": "Não implementado ainda"
+      }
+    },
+    {
+      "type": "Ignored Test",
+      "file_path": "examples/python-project/tests/test_calculator.py",
+      "line_number": 61,
+      "severity": "high",
+      "description": "Método de teste 'test_multiplication_ignored' está marcado para ser ignorado/pulado. Razão: Teste ignorado temporariamente",
+      "suggestion": "Investigue por que este teste está sendo ignorado. Corrija o teste ou remova-o se não for mais necessário.",
+      "method_name": "test_multiplication_ignored",
+      "details": {
+        "skip_reason": "Teste ignorado temporariamente"
+      }
+    },
+    {
+      "type": "Assertion Roulette",
+      "file_path": "examples/python-project/tests/test_user_service.py",
+      "line_number": 50,
+      "severity": "medium",
+      "description": "Método de teste 'test_user_operations_with_many_assertions' tem 6 asserções sem mensagens descritivas.",
+      "suggestion": "Adicione mensagens descritivas às asserções para facilitar a identificação de falhas. Exemplo: assert x == y, 'X deveria ser igual a Y'",
+      "method_name": "test_user_operations_with_many_assertions",
+      "details": {
+        "assertion_count": 6
+      }
+    }
+  ]
+}

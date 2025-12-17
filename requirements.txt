@@ -1,0 +1,11 @@
+# Test Smell Detector - Requirements
+
+# Core dependencies
+PyYAML>=6.0
+
+# Java parsing (optional, for Java test analysis)
+javalang>=0.13.0
+
+# Development dependencies
+pytest>=7.0.0
+pytest-cov>=4.0.0

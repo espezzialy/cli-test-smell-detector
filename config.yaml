@@ -1,0 +1,14 @@
+# Test Smell Detector Configuration
+# Configure os limiares para detecção de test smells
+
+# Assertion Roulette: Número máximo de asserções sem mensagens descritivas
+assertion_roulette_threshold: 3
+
+# Long Test: Número máximo de linhas de código em um método de teste
+long_test_threshold: 50
+
+# Test Code Duplication: Limiar de similaridade para detectar duplicação (0.0 - 1.0)
+duplication_similarity_threshold: 0.8
+
+# Logging level: DEBUG, INFO, WARNING, ERROR
+log_level: INFO
